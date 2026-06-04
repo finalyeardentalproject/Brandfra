@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 40" fill="none">
+  <path d="M20 7L32 12V22C32 29 27 34 20 36C13 34 8 29 8 22V12L20 7Z" fill="#1E3A8A" stroke="#3B82F6" stroke-width="2"/>
+  <path d="M15 20L18.5 23.5L25 17" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="44" y="26" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="800" fill="#FFFFFF">ATS <tspan fill="#60A5FA" font-weight="400">Verify</tspan></text>
+</svg>

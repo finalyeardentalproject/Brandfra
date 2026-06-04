@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 40" fill="none">
+  <path d="M10 10V30M10 20H26M26 10V30" stroke="#EF4444" stroke-width="3" stroke-linecap="round"/>
+  <path d="M30 30L34 10H38L42 30" stroke="#F87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="50" y="27" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="900" fill="#FFFFFF" letter-spacing="2">HANZ</text>
+</svg>

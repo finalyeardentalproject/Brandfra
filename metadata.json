@@ -1,0 +1,6 @@
+{
+  "name": "Brandfra",
+  "description": "The complete visibility and growth ecosystem for high-net-worth individuals, executives, and ambitious enterprises.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
